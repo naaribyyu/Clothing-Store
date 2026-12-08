@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Flagship Boutique — Naari by Yu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-[#FAF7F2] text-[#1F1B18]">
+  <div id="site-header"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-18">
+    <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+      <span class="text-xs uppercase tracking-[0.24em] text-[#9E4735] font-semibold">Concierge & Salon</span>
+      <h1 class="font-serif-display text-5xl font-semibold text-[#1F1B18]">Visit or Write to Us</h1>
+      <p class="text-sm sm:text-base text-[#6E6259]">Whether you need sizing guidance, bridal appointments, or custom blouse tailoring, our Colombo stylists are here to assist.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <!-- Boutique Details -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="bg-[#FFFDF9] p-7 rounded-2xl border border-[#E5DCCF] space-y-5">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.2em] text-[#9E4735] font-semibold">Flagship Atelier</span>
+            <h2 class="font-serif-display text-3xl font-semibold mt-1">Cinnamon Gardens Salon</h2>
+          </div>
+          <div class="space-y-4 text-sm text-[#4A413A]">
+            <div>
+              <p class="font-semibold text-[#1F1B18]">Address</p>
+              <p>42 Ward Place, Colombo 07, Sri Lanka</p>
+            </div>
+            <div>
+              <p class="font-semibold text-[#1F1B18]">Boutique Hours</p>
+              <p>Tuesday – Sunday: 10:00 AM – 7:00 PM</p>
+              <p class="text-xs text-[#6E6259]">Monday open by private bridal appointment</p>
+            </div>
+            <div>
+              <p class="font-semibold text-[#1F1B18]">Direct Concierge</p>
+              <p>Phone / WhatsApp: <a href="tel:0774810136" class="text-[#9E4735] hover:underline font-medium">0774810136</a></p>
+              <p>Email: <a href="mailto:naaribyyu@gmail.com" class="text-[#9E4735] hover:underline font-medium">naaribyyu@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="#contact-form-box" class="inline-flex items-center justify-center py-3 bg-[#F2ECE1] hover:bg-[#9E4735] hover:text-white text-[#1F1B18] text-xs uppercase tracking-[0.18em] font-semibold rounded-xl transition">
+              Book a Fitting
+            </a>
+            <a href="https://wa.me/94774810136" target="_blank" rel="noopener" class="inline-flex items-center justify-center py-3 bg-[#1F1B18] hover:bg-[#9E4735] text-white text-xs uppercase tracking-[0.18em] font-semibold rounded-xl transition">
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-[#E5DCCF] aspect-[4/3]">
+          <img src="assets/images/about-atelier.jpg" alt="Inside Naari by Yu Salon" class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Contact Form + FAQs -->
+      <div class="lg:col-span-7 space-y-10">
+        <div id="contact-form-box" class="bg-[#FFFDF9] p-7 sm:p-9 rounded-2xl border border-[#E5DCCF] shadow-xs">
+          <h2 class="font-serif-display text-3xl font-semibold text-[#1F1B18] mb-2">Send an Inquiry</h2>
+          <p class="text-sm text-[#6E6259] mb-6">We typically reply within 2 business hours.</p>
+
+          <form id="contact-inquiry-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-[#6E6259] mb-1.5">Your Name</label>
+                <input type="text" required placeholder="Nethmi Silva"
+                  class="w-full px-4 py-3 rounded-xl bg-[#FAF7F2] border border-[#D8CBB8] text-sm focus:outline-none focus:border-[#9E4735]" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-[#6E6259] mb-1.5">Email or WhatsApp</label>
+                <input type="text" required placeholder="nethmi@example.com"
+                  class="w-full px-4 py-3 rounded-xl bg-[#FAF7F2] border border-[#D8CBB8] text-sm focus:outline-none focus:border-[#9E4735]" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-[#6E6259] mb-1.5">Topic</label>
+              <select class="w-full px-4 py-3 rounded-xl bg-[#FAF7F2] border border-[#D8CBB8] text-sm focus:outline-none focus:border-[#9E4735]">
+                <option>Sizing & Blouse Tailoring</option>
+                <option>Bridal Atelier Appointment</option>
+                <option>Order Status & Delivery</option>
+                <option>International Shipping</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-[#6E6259] mb-1.5">Message</label>
+              <textarea rows="4" required placeholder="Tell us which piece or date you have in mind..."
+                class="w-full px-4 py-3 rounded-xl bg-[#FAF7F2] border border-[#D8CBB8] text-sm focus:outline-none focus:border-[#9E4735]"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 bg-[#1F1B18] hover:bg-[#9E4735] text-white text-xs uppercase tracking-[0.22em] font-semibold rounded-xl transition">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="space-y-4">
+          <h3 class="font-serif-display text-3xl font-semibold text-[#1F1B18]">Frequently Asked Questions</h3>
+          <div id="contact-faq-list" class="bg-[#FFFDF9] rounded-2xl border border-[#E5DCCF] px-6 divide-y divide-[#E5DCCF]"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const DATA = window.NAARI_DATA;
+      const faqList = document.getElementById('contact-faq-list');
+      if (faqList) {
+        faqList.innerHTML = DATA.faqs
+          .map(
+            (f, i) => `
+          <div class="accordion-item ${i === 0 ? 'open' : ''} py-4">
+            <button class="accordion-trigger w-full flex items-center justify-between text-left gap-4">
+              <span class="font-medium text-sm sm:text-base text-[#1F1B18]">${f.q}</span>
+              <span class="accordion-icon text-xl text-[#9E4735] leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="pt-3 text-sm text-[#6E6259] leading-relaxed">${f.a}</p>
+            </div>
+          </div>
+        `
+          )
+          .join('');
+
+        faqList.querySelectorAll('.accordion-trigger').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            btn.closest('.accordion-item').classList.toggle('open');
+          });
+        });
+      }
+
+      document.getElementById('contact-inquiry-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        e.target.reset();
+        window.NaariApp.showToast('Thank you! Our Colombo stylist team will reach out shortly.');
+      });
+    });
+  </script>
+</body>
+</html>

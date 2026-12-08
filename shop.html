@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All Pieces — Naari by Yu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-[#FAF7F2] text-[#1F1B18]">
+  <div id="site-header"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <!-- Page Header -->
+    <div class="border-b border-[#E5DCCF] pb-8 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div>
+        <nav class="text-xs uppercase tracking-[0.2em] text-[#6E6259] mb-2">
+          <a href="index.html" class="hover:text-[#9E4735]">Home</a> / <span class="text-[#1F1B18]">Shop All</span>
+        </nav>
+        <h1 class="font-serif-display text-4xl sm:text-5xl font-semibold text-[#1F1B18]">The Artisanal Wardrobe</h1>
+        <p class="text-sm text-[#6E6259] mt-2 max-w-xl">Handwoven mulberry silk sarees, organic Ceylon flax linen dresses, and heirloom festive separates made in limited runs.</p>
+      </div>
+      <div class="w-full md:w-72">
+        <div class="relative">
+          <input id="shop-search-input" type="text" placeholder="Search pieces or fabrics..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-full bg-[#FFFDF9] border border-[#D8CBB8] text-sm focus:outline-none focus:border-[#9E4735]" />
+          <svg class="w-4 h-4 text-[#6E6259] absolute left-3.5 top-3" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Pills & Sort -->
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button data-cat-pill="all" class="px-5 py-2 rounded-full text-xs uppercase tracking-[0.16em] font-semibold border border-[#D8CBB8] transition">All Pieces</button>
+        <button data-cat-pill="sarees" class="px-5 py-2 rounded-full text-xs uppercase tracking-[0.16em] font-semibold border border-[#D8CBB8] transition">Sarees & Drapes</button>
+        <button data-cat-pill="linen" class="px-5 py-2 rounded-full text-xs uppercase tracking-[0.16em] font-semibold border border-[#D8CBB8] transition">Ceylon Linen</button>
+        <button data-cat-pill="kurtas" class="px-5 py-2 rounded-full text-xs uppercase tracking-[0.16em] font-semibold border border-[#D8CBB8] transition">Kurtas & Separates</button>
+        <button data-cat-pill="bridal" class="px-5 py-2 rounded-full text-xs uppercase tracking-[0.16em] font-semibold border border-[#D8CBB8] transition">Bridal Atelier</button>
+      </div>
+
+      <div class="flex items-center justify-between sm:justify-end gap-4">
+        <span id="shop-results-count" class="text-xs text-[#6E6259]"></span>
+        <select id="shop-sort-select"
+          class="px-4 py-2 rounded-lg bg-[#FFFDF9] border border-[#D8CBB8] text-xs uppercase tracking-wider font-medium focus:outline-none focus:border-[#9E4735]">
+          <option value="featured">Sort: Featured</option>
+          <option value="newest">Sort: Newest First</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Main Layout: Sidebar Filters + Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <aside class="lg:col-span-3 bg-[#FFFDF9] p-6 rounded-2xl border border-[#E5DCCF] space-y-6 lg:sticky lg:top-28">
+        <div class="flex items-center justify-between border-b border-[#E5DCCF] pb-3">
+          <h2 class="text-xs uppercase tracking-[0.2em] font-semibold text-[#1F1B18]">Refine Selection</h2>
+          <button id="clear-filters-btn" class="text-xs text-[#9E4735] hover:underline">Reset</button>
+        </div>
+
+        <!-- Size Filter -->
+        <div class="space-y-2.5">
+          <p class="text-xs uppercase tracking-wider text-[#6E6259] font-medium">Size</p>
+          <div class="flex flex-wrap gap-2">
+            <button data-size-filter="all" class="size-pill active px-3 py-1.5 text-xs border border-[#D8CBB8] rounded-md">All</button>
+            <button data-size-filter="XS" class="size-pill px-3 py-1.5 text-xs border border-[#D8CBB8] rounded-md">XS</button>
+            <button data-size-filter="S" class="size-pill px-3 py-1.5 text-xs border border-[#D8CBB8] rounded-md">S</button>
+            <button data-size-filter="M" class="size-pill px-3 py-1.5 text-xs border border-[#D8CBB8] rounded-md">M</button>
+            <button data-size-filter="L" class="size-pill px-3 py-1.5 text-xs border border-[#D8CBB8] rounded-md">L</button>
+            <button data-size-filter="XL" class="size-pill px-3 py-1.5 text-xs border border-[#D8CBB8] rounded-md">XL</button>
+          </div>
+        </div>
+
+        <!-- Price Range -->
+        <div class="space-y-2.5 pt-2 border-t border-[#E5DCCF]">
+          <div class="flex items-center justify-between">
+            <p class="text-xs uppercase tracking-wider text-[#6E6259] font-medium">Max Price</p>
+            <span id="price-range-label" class="text-xs font-semibold text-[#1F1B18]"></span>
+          </div>
+          <input id="shop-price-range" type="range" min="10000" max="75000" step="1000" value="75000"
+            class="w-full accent-[#9E4735] cursor-pointer" />
+        </div>
+
+        <!-- Atelier Promise -->
+        <div class="p-4 rounded-xl bg-[#F2ECE1] space-y-1.5 text-xs text-[#4A413A]">
+          <p class="font-semibold text-[#1F1B18]">Complimentary Blouse Tailoring</p>
+          <p>Available on all Bridal & Signature Silk Sarees. Add measurements at checkout.</p>
+        </div>
+      </aside>
+
+      <div class="lg:col-span-9">
+        <div id="shop-products-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
